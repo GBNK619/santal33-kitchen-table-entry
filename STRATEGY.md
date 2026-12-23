@@ -25,3 +25,5 @@ Validation in `main.ts` guards the judging criteria before anything is
 written: 1-1000 characters, all eight note names, nine positive gram amounts
 summing to 100.0, alcohol and sandalwood dominance, mixing order, patch-test
 and cure phrases, no em dash, and no leading or trailing whitespace.
+
+Validated locally before submission.
